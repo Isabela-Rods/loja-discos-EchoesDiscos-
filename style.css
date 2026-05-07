@@ -4,9 +4,36 @@
     color: white;
 }
 
+.div-painel {
+    background-color: rgba(150, 97, 12, 1); /* O fundo agora fica na div inteira */
+    padding: 10px 40px; /* Espaçamento interno */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Remova o background do h2 para não conflitar */
 .div-painel h2 {
-    background-color: rgba(150, 97, 12, 1); 
-    padding: 20px;
+    background-color: transparent; 
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilização do Botão de Sair */
+.btn-sair {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-sair:hover {
+    background-color: white;
+    color: rgba(150, 97, 12, 1);
 }
 
 .img-disco-topo {
@@ -21,6 +48,10 @@
     height: 100px; 
     margin-top: 40px; 
     border-radius: 20px;
+}
+
+.adiciona h1 {
+    margin-top: 20px; /* Ajuste o valor conforme necessário */
 }
 
 .input-group-custom {
