@@ -161,3 +161,58 @@
 /* Cores específicas dos cabeçalhos das compras */
 .bg-maria { background-color: rgba(251, 223, 162, 0.54); }
 .bg-gabriel { background-color: #9f4e238a; }
+
+
+/* --- AJUSTES PARA CELULARES (Media Query) --- */
+@media (max-width: 768px) {
+    /* Ajusta o topo e imagem */
+    .img-disco-topo {
+        width: 150px;
+        margin-left: 0;
+        margin-top: 0;
+        display: block;
+        margin: 0 auto;
+    }
+
+    /* Remove as larguras fixas de 1150px/1300px e margens de 100px */
+    .adiciona-container, 
+    .estoque-titulo-container, 
+    .estoque-container, 
+    .compra-header-titulo, 
+    .card-historico {
+        width: 95% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        height: auto; /* Permite que o conteúdo cresça verticalmente */
+    }
+
+    /* Ajusta os grupos de input para ficarem um embaixo do outro */
+    .input-group-custom, 
+    .input-group-right {
+        width: 90% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* Ajusta o botão de cadastrar */
+    .btn-cadastrar-disco {
+        width: 90% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        display: block;
+    }
+
+    /* Ajusta o formulário para não quebrar o layout */
+    .card-body .d-flex {
+        flex-direction: column !important;
+    }
+
+    /* Ajuste de fontes para não estourarem no mobile */
+    .btn-lista {
+        font-size: 20px;
+    }
+    
+    .lista-discos li {
+        font-size: 16px;
+    }
+}
